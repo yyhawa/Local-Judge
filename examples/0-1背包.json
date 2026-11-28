@@ -1,0 +1,53 @@
+{
+  "version": 1,
+  "title": "0-1 Knapsack",
+  "description": "Given n items, item i has weight w_i and value v_i. You may take each item at most once. Find the maximum total value you can obtain without exceeding the weight limit W.\nConstraints: 1 <= n <= 200, 0 <= W <= 2000, 1 <= w_i <= 2000, and 0 <= v_i <= 10000.",
+  "input": "The first line contains two integers, n and W. Each of the next n lines contains two integers, w_i and v_i, giving the weight and value of an item.",
+  "output": "Print one integer, the maximum total value.",
+  "timeLimitMs": 1000,
+  "difficulty": 0.42,
+  "samples": [
+    {
+      "input": "3 5\n2 3\n3 4\n4 5\n",
+      "output": "7\n"
+    },
+    {
+      "input": "2 6\n2 5\n5 11\n",
+      "output": "11\n"
+    }
+  ],
+  "tests": [
+    {
+      "input": "3 5\n2 3\n3 4\n4 5\n",
+      "output": "7\n"
+    },
+    {
+      "input": "2 6\n2 5\n5 11\n",
+      "output": "11\n"
+    },
+    {
+      "input": "2 0\n1 7\n2 4\n",
+      "output": "0\n"
+    },
+    {
+      "input": "1 1\n2 8\n",
+      "output": "0\n"
+    },
+    {
+      "input": "2 10\n10 0\n1 0\n",
+      "output": "0\n"
+    },
+    {
+      "input": "3 10\n1 10\n1 10\n1 10\n",
+      "output": "30\n"
+    },
+    {
+      "input": "4 7\n4 100\n3 99\n6 150\n7 200\n",
+      "output": "200\n"
+    },
+    {
+      "input": "1 2000\n2000 10000\n",
+      "output": "10000\n"
+    }
+  ]
+}
