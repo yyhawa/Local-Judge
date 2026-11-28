@@ -1,0 +1,41 @@
+{
+  "version": 1,
+  "title": "Traveling Salesperson Problem",
+  "description": "There are n cities numbered from 0 to n - 1. For each pair of distinct cities, there is a directed road from city i to city j with travel cost d_ij. Starting at city 0, visit every other city exactly once and return to city 0. Find the minimum total cost.\nConstraints: 2 <= n <= 18, d_ii = 0, and 1 <= d_ij <= 100000 for i != j. The cost from i to j may differ from the cost from j to i.",
+  "input": "The first line contains an integer n. Each of the next n lines contains n integers describing the travel cost matrix.",
+  "output": "Print one integer, the minimum total cost.",
+  "timeLimitMs": 2000,
+  "difficulty": 0.63,
+  "samples": [
+    {
+      "input": "3\n0 2 9\n4 0 3\n5 8 0\n",
+      "output": "10\n"
+    },
+    {
+      "input": "2\n0 7\n3 0\n",
+      "output": "10\n"
+    }
+  ],
+  "tests": [
+    {
+      "input": "3\n0 2 9\n4 0 3\n5 8 0\n",
+      "output": "10\n"
+    },
+    {
+      "input": "2\n0 7\n3 0\n",
+      "output": "10\n"
+    },
+    {
+      "input": "2\n0 100000\n100000 0\n",
+      "output": "200000\n"
+    },
+    {
+      "input": "4\n0 2 8 9\n6 0 3 8\n7 5 0 4\n1 9 9 0\n",
+      "output": "10\n"
+    },
+    {
+      "input": "18\n0 1 1 1 1 1  1 1 1 1 1 1  1 1 1 1 1 1\n1 0 1 1 1 1  1 1 1 1 1 1  1 1 1 1 1 1\n1 1 0 1 1 1  1 1 1 1 1 1  1 1 1 1 1 1\n1 1 1 0 1 1  1 1 1 1 1 1  1 1 1 1 1 1\n1 1 1 1 0 1  1 1 1 1 1 1  1 1 1 1 1 1\n1 1 1 1 1 0  1 1 1 1 1 1  1 1 1 1 1 1\n1 1 1 1 1 1  0 1 1 1 1 1  1 1 1 1 1 1\n1 1 1 1 1 1  1 0 1 1 1 1  1 1 1 1 1 1\n1 1 1 1 1 1  1 1 0 1 1 1  1 1 1 1 1 1\n1 1 1 1 1 1  1 1 1 0 1 1  1 1 1 1 1 1\n1 1 1 1 1 1  1 1 1 1 0 1  1 1 1 1 1 1\n1 1 1 1 1 1  1 1 1 1 1 0  1 1 1 1 1 1\n1 1 1 1 1 1  1 1 1 1 1 1  0 1 1 1 1 1\n1 1 1 1 1 1  1 1 1 1 1 1  1 0 1 1 1 1\n1 1 1 1 1 1  1 1 1 1 1 1  1 1 0 1 1 1\n1 1 1 1 1 1  1 1 1 1 1 1  1 1 1 0 1 1\n1 1 1 1 1 1  1 1 1 1 1 1  1 1 1 1 0 1\n1 1 1 1 1 1  1 1 1 1 1 1  1 1 1 1 1 0\n",
+      "output": "18\n"
+    }
+  ]
+}

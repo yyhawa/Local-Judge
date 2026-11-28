@@ -1,0 +1,12 @@
+Local Judge lets you evaluate algorithm solutions locally. You can also use an AI assistant to design and import problems on the topics and at the difficulty levels you want to practice.
+
+To import your own problems:
+1. Choose an AI chat assistant such as DeepSeek, Kimi, or ChatGPT.
+2. Open Settings in Local Judge and copy FORMAT.md to your Desktop.
+3. Upload FORMAT.md to the assistant and ask it to generate a ZIP problem package that follows the Local Judge format.
+4. Describe the problem you want. For example, ask for a depth-first search problem with a difficulty of about 0.30.
+5. Download the ZIP package.
+6. Open or create a collection in Local Judge and click Import. Drop the ZIP package into the dialog or select it with Browse.
+7. To import a whole collection at once, put the individual ZIP packages in one folder and import that folder.
+
+Local Judge uses the difficulty scale defined in FORMAT.md. The assistant can use that document to match a problem to a difficulty value. You can also read it to get a feel for the scale.
